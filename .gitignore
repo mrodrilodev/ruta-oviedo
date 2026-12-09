@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.cache/
+ruta_oviedo.html
+resultado.json
+.DS_Store
+.Rhistory
+.Rhistory

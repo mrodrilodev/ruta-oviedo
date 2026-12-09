@@ -1,0 +1,3 @@
+ortools>=9.8
+folium>=0.15
+requests>=2.31

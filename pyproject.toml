@@ -1,0 +1,23 @@
+[project]
+name = "ruta-oviedo"
+version = "0.2.0"
+description = "Optimización de rutas de reparto en coche sobre calles reales (OSRM + OR-Tools)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "ortools>=9.8",
+    "folium>=0.15",
+    "requests>=2.31",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
